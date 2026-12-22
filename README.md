@@ -7,4 +7,4 @@
 
 | 開催日 | ハッカソン名 | 作品名 | 振り返り |
 | --- | --- | --- | --- |
-| 2026/11/01〜11/14 | DevFest GDGoC Japan Hackathon 2026 | Bridge Work | [詳細]() |
+| 2026/11/01〜11/14 | DevFest GDGoC Japan Hackathon 2026 | Bridge Work | [詳細](./2026_11_devfest.md) |
